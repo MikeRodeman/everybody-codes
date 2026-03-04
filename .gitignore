@@ -1,0 +1,11 @@
+# Ignore puzzle inputs
+*notes.txt
+
+# Python standard ignores
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files (prevents cross-platform junk)
+.DS_Store
+Thumbs.db
